@@ -1,8 +1,14 @@
 <h1 align="center">Hey, I'm Siddhanta 👋</h1>
 
 <p align="center">
+  <b>Welcome to my GitHub!</b><br/>
+  This is where I share what I'm building, experimenting with, and learning along the way.<br/>
+  Feel free to explore and reach out!
+</p>
+
+<p align="center">
   <b>Software Engineer</b> · Backend · Full-Stack · Applied AI<br/>
-  I build things end to end, from the database to the deploy.
+  I build things end to end, from the database to deployment.
 </p>
 
 <p align="center">
@@ -27,43 +33,34 @@ I joined a research project having never touched reinforcement learning. A few m
 
 That's how I like to work. I take on the unfamiliar, break it into pieces, and own it until it's running. I care about software that is reliable, easy to debug, and pleasant to use, whether that's a clean API, a full-stack product, or an AI agent that behaves predictably.
 
-**Open to:** backend, full-stack, and applied AI engineering roles.
-
 ---
 
-## 🚀 Projects
+## 🚀 A Few Things I've Built
 
-| Project | What it is | Built with |
-|---|---|---|
-| **[Rewind](https://github.com/Siddhanta22/Rewind)** | LLM-driven browser agent that compiles successful runs into versioned replay artifacts. Replays run with zero LLM calls: **0.41s vs 13.1s (32x faster)** on a demo banking workflow | Python, Playwright, Pydantic, Claude API, MCP |
-| **[Prompt Tracer](https://github.com/Siddhanta22)** | Chrome extension that scores prompts in real time on a 5-point rubric, with a live feedback panel inside ChatGPT, Claude, Grok, and Gemini | JavaScript, Manifest V3 |
-| **[yourAIbrief](https://github.com/Siddhanta22)** | Full-stack AI newsletter platform: magic-link auth, personalized topics and schedules, 50+ sources, per-issue open/click analytics | Next.js, TypeScript, Prisma, PostgreSQL, Resend, Vercel |
-| **[Self-Heal System](https://github.com/Siddhanta22/Self-Healing-System)** | Backend that embeds error logs, retrieves similar past incidents, and sends LLM-generated fixes to Slack | Flask, PostgreSQL, LangChain, FAISS |
+Here are some of my projects. You'll find more in my [repositories](https://github.com/Siddhanta22?tab=repositories).
 
-<details>
-<summary><b>More on each</b></summary>
+- ⏪ **[Rewind](https://github.com/Siddhanta22/Rewind):** a browser agent that records a workflow once, then replays it without additional LLM calls, 32x faster in my benchmark.
+- 📰 **[yourAIbrief](https://github.com/Siddhanta22/yourAIbrief):** an AI newsletter that runs itself and delivers the latest in AI straight to your inbox.
+- 🩺 **[Self-Heal](https://github.com/Siddhanta22/Self-Healing-System):** an AI-powered incident assistant that finds similar past errors and recommends fixes.
+- 🎬 **[Swipeflix](https://github.com/Siddhanta22/swipeflix):** can't decide what to watch? Swipe your way to a movie.
+- 🔍 **Prompt Tracer:** a Chrome extension that scores your prompts as you write them.
 
-**Rewind:** Drives a demo banking app from accessibility-tree snapshots. Recorded workflows are exposed to AI agents through an MCP server with action allowlisting, approval gating, and secret redaction.
-
-**Prompt Tracer:** Dual-mode optimization: a privacy-safe rule-based optimizer plus an optional OpenAI rewrite, with ambiguity detection that separates prompts needing clarification from prompts needing restructuring.
-
-**yourAIbrief:** Live demo deployed on Vercel.
-
-**Self-Heal System:** Severity-based Slack alerts and a chatbot with access to recent error logs, database stats, and a read-only SQL interface restricted to SELECT queries.
-
-</details>
+...and a lot more in there. Dig in!
 
 ---
 
 ## 💼 Experience
 
 **Research Assistant, Penn State** · Sep 2025 to Dec 2025
+
 Evaluated reinforcement learning approaches for a two-LLM code generation and verification pipeline. Proposed PPO and designed a reward framework using GCC diagnostics, KLEE symbolic execution, and CodeQL results.
 
 **GenAI Intern, HCL Technologies** · May 2025 to Aug 2025
+
 Built a RAG-based support automation prototype (Flask, LangChain, FAISS) that analyzes error logs, retrieves similar incidents and docs, and sends Slack alerts with remediation recommendations. Orchestrated multi-agent workflows across APIs, databases, and Confluence using MCP.
 
 **Data Analytics Intern, Elevatoz Loyalty** · Jun 2024 to Aug 2024
+
 Cleaned, transformed, and analyzed structured datasets with SQL, Pandas, and NumPy.
 
 ---
@@ -100,11 +97,10 @@ Cleaned, transformed, and analyzed structured datasets with SQL, Pandas, and Num
 
 ## 🌱 What I'm Into
 
-- Backend systems and clean API design
-- Full-stack products people actually use
-- Developer tools and observability
-- Making automation and AI agents dependable
+Honestly, a lot. I'm still exploring, and I like it that way. Backend, frontend, AI, data, developer tools, automation, research: if there's something new to figure out and something useful to build, I'm probably into it, or about to be.
 
 ---
+
+<p align="center">Thanks for stopping by! Always happy to connect and talk about software, ideas, or something interesting you're building.</p>
 
 <p align="center"><i>Build things that solve real problems, and keep improving them.</i></p>
