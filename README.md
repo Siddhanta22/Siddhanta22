@@ -37,9 +37,6 @@ Hi, I'm Siddhanta. Most of what's here started as *"there has to be a better way
 </td>
 <td width="50%" valign="top">
 
-**[Codebase explorer](https://github.com/Siddhanta22/code_editor)** · Upload a repo and ask it questions. It parses Python into a call graph, embeds every symbol into FAISS, and answers "what breaks if I change this?" with a risk level, inside a Monaco editor.
-<br><sub>Python AST · FAISS · OpenAI · React · Monaco</sub>
-
 **[AI Transcript](https://github.com/Siddhanta22/AI_transcript)** · Record or upload audio, transcribe it with Whisper, and let an LLM strip the "um"s and "like"s. [Watch the demo](https://www.loom.com/share/da220be0a60640dbbbe3ffa6c4182a31).
 <br><sub>FastAPI · Whisper · GPT-4o mini</sub>
 
