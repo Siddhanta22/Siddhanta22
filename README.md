@@ -13,7 +13,7 @@
 
 > I like taking something slow, flaky or annoying and making it fast, predictable or gone.
 
-Hi, I'm Siddhanta. Most of what's here started as *"there has to be a better way to do this,"* and I usually learn the tech I need on the way. These days that's mostly AI agents that behave, developer tools, and small apps that feel good to use.
+Hi, I'm Siddhanta. Most of what's here started as *"there has to be a better way to do this,"* and I usually learn the tech I need on the way. These days that's mostly AI agents that behave, developer tools, and apps that feel good to use.
 
 <br>
 
