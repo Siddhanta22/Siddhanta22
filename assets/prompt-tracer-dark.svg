@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="Prompt Tracer demo: an OpenAI key typed into a prompt is underlined in red, the send is held, and the key is redacted to [OPENAI_KEY_1].">
+  <style>
+    .cover { animation: type 12s steps(60) infinite; }
+    .caret { animation: caret 12s steps(60) infinite; }
+    .catch { animation: catch 12s linear infinite; }
+    .key { animation: key 12s linear infinite; }
+    .tag { animation: tag 12s linear infinite; }
+    .panel { animation: panel 12s cubic-bezier(.16,1,.3,1) infinite; }
+    .press { animation: press 12s linear infinite; }
+    .sent { animation: sent 12s linear infinite; }
+    @keyframes type { 0% { transform: translateX(0); } 28%, 100% { transform: translateX(652.0px); } }
+    @keyframes caret { 0% { opacity: 1; transform: translateX(0); } 28% { opacity: 1; transform: translateX(648.0px); } 29%, 100% { opacity: 0; transform: translateX(648.0px); } }
+    @keyframes catch { 0%, 29% { opacity: 0; } 31%, 66% { opacity: 1; } 67%, 100% { opacity: 0; } }
+    @keyframes key { 0%, 66% { opacity: 1; } 67%, 100% { opacity: 0; } }
+    @keyframes tag { 0%, 66% { opacity: 0; } 68%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes panel { 0%, 36% { opacity: 0; transform: translateY(16px); } 40%, 65% { opacity: 1; transform: translateY(0); } 68%, 100% { opacity: 0; transform: translateY(16px); } }
+    @keyframes press { 0%, 58% { opacity: 0; } 59%, 64% { opacity: .35; } 65%, 100% { opacity: 0; } }
+    @keyframes sent { 0%, 70% { opacity: 0; } 73%, 94% { opacity: 1; } 97%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1000" height="340" fill="#0d1117"/>
+  <rect x="40.5" y="48.5" width="919" height="76" rx="14" fill="#151b23" stroke="#2c3644"/>
+  <text x="72" y="92" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="18" fill="#eef3f5" textLength="410.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">this request keeps failing, my key is </text>
+  <text class="key" x="482.4" y="92" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="18" fill="#eef3f5" textLength="237.6" lengthAdjust="spacingAndGlyphs">sk-proj-8fQ2wLm7Vt3rXa</text>
+  <text class="tag" opacity="0" x="482.4" y="92" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="18" fill="#f08a3c" textLength="151.2" lengthAdjust="spacingAndGlyphs">[OPENAI_KEY_1]</text>
+  <path class="catch" d="M 482.4 100 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0" fill="none" stroke="#f0625a" stroke-width="1.6"/>
+  <clipPath id="box"><rect x="41" y="49" width="918" height="75" rx="14"/></clipPath>
+  <g clip-path="url(#box)"><rect class="cover" x="70" y="70" width="656.0" height="36" fill="#151b23" transform="translate(652.0 0)"/></g>
+  <rect class="caret" opacity="0" x="72" y="75" width="2" height="22" fill="#f08a3c"/>
+  <text class="sent" opacity="0" x="928" y="92" text-anchor="end" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#98a4b0">sent, redacted ✓</text>
+  <g class="panel">
+    <rect x="441.9" y="140.5" width="430" height="150" rx="10" fill="#151b23" stroke="#2c3644"/>
+    <rect x="442.4" y="141" width="4" height="149" rx="2" fill="#f0625a"/>
+    <text x="466.4" y="174" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#eef3f5">Hold on, this has an OpenAI key</text>
+    <text x="466.4" y="198" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#98a4b0">Checked on your device. Nothing was sent.</text>
+    <rect x="466.4" y="226" width="160" height="38" rx="7" fill="#f08a3c"/>
+    <rect class="press" opacity="0" x="466.4" y="226" width="160" height="38" rx="7" fill="#eef3f5"/>
+    <text x="546.4" y="250" text-anchor="middle" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f1724">Redact all &amp; send</text>
+    <rect x="638.9" y="226.5" width="120" height="37" rx="7" fill="none" stroke="#2c3644"/>
+    <text x="698.4" y="250" text-anchor="middle" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c6cfd6">Send anyway</text>
+  </g>
+  <text x="40" y="322" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#98a4b0" letter-spacing="0.06em">PROMPT TRACER 3.0  ·  AN ILLUSTRATION OF THE STOP PANEL</text>
+</svg>

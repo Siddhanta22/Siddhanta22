@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Rewind demo workflow: 13.1 seconds with an LLM in the loop, 0.41 seconds on replay, 32 times faster">
+  <style>
+    .bar { transform-box: fill-box; transform-origin: left; }
+    .slow { animation: slow 10s linear infinite; }
+    .fast { animation: fast 10s linear infinite; }
+    .won { animation: won 10s linear infinite; }
+    .done { animation: done 10s linear infinite; }
+    @keyframes slow { 0% { transform: scaleX(0); } 70.0%, 96% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+    @keyframes fast { 0% { transform: scaleX(0); } 2.2%, 96% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+    @keyframes won { 0%, 2.2% { opacity: 0; } 4.2%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes done { 0%, 70.0% { opacity: 0; } 72.0%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1000" height="190" fill="#f2f6f7"/>
+  <line x1="64" y1="24" x2="936" y2="24" stroke="#0f1724" stroke-width="1"/>
+  <text x="64" y="46" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5f6b78" letter-spacing="0.06em">REWIND  ·  THE SAME WORKFLOW, RACED</text>
+  <text x="64" y="80" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#3a4452">Claude in the loop, deciding every step</text>
+  <text class="done" x="936" y="80" text-anchor="end" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#3a4452">13.1 s</text>
+  <rect x="64.5" y="88.5" width="871" height="24" rx="2" fill="none" stroke="#cdd5da"/>
+  <rect class="bar slow" x="64" y="88" width="872" height="25" rx="2" fill="#5f6b78" fill-opacity=".55"/>
+  <text x="64" y="142" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#3a4452">Replay from the recorded artifact, zero LLM calls</text>
+  <text class="won" x="936" y="142" text-anchor="end" font-family="'Geist', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e8792b">0.41 s  ·  32× faster</text>
+  <rect x="64.5" y="150.5" width="871" height="24" rx="2" fill="none" stroke="#cdd5da"/>
+  <rect class="bar fast" x="64" y="150" width="27.3" height="25" rx="2" fill="#e8792b"/>
+</svg>
