@@ -17,18 +17,6 @@ Hi, I'm Siddhanta. Most of what's here started as *"there has to be a better way
 
 <br>
 
-## ⚡ Recently shipped <sub>· updates itself every day</sub>
-
-<!-- recent:start -->
-- **[siddhantamohanty.github.io](https://github.com/Siddhanta22/siddhantamohanty.github.io)** · [Projects: describe Prompt Tracer as the leak check it is now, with new screenshots](https://github.com/Siddhanta22/siddhantamohanty.github.io/commit/32e43c429bbb2516575002f4650393b699205bf5) <sub>2026-12-12</sub>
-- **[prompt_tracer](https://github.com/Siddhanta22/prompt_tracer)** · [Update the README for the panel title, popup status and welcome page](https://github.com/Siddhanta22/prompt_tracer/commit/aef3d608a62ea18b95b83a096949d0d28bbcfff5) <sub>2026-12-12</sub>
-- **[yourAIbrief](https://github.com/Siddhanta22/yourAIbrief)** · [Fit the number box's figure to its column so words never break mid-word](https://github.com/Siddhanta22/yourAIbrief/commit/0c0a3babbc0133cb2aeb67a7fa3a162685dd6c28) <sub>2026-12-09</sub>
-- **[Rewind](https://github.com/Siddhanta22/Rewind)** · [Add letting recording reuse saved recordings to the README's next steps](https://github.com/Siddhanta22/Rewind/commit/f5de568babc69d12f912d15c5d8ba2212d918ea5) <sub>2026-12-06</sub>
-- **[Self-Healing-System](https://github.com/Siddhanta22/Self-Healing-System)** · [Reload on code changes by default, keeping Flask's debugger off](https://github.com/Siddhanta22/Self-Healing-System/commit/5f028d40c1893bc06ee922cfbb52a43f04dc21f0) <sub>2026-11-29</sub>
-<!-- recent:end -->
-
-<br>
-
 ## 🤖 Agents that behave
 
 <picture>
