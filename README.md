@@ -74,36 +74,21 @@ A Chrome extension that catches API keys, passwords and card numbers in your pro
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Siddhanta22/Scout"><img src="assets/scout-2.jpg" alt="Scout shortlist with a fit score and its reasons"></a>
-
-**[Scout](https://github.com/Siddhanta22/Scout)** · Helps student consulting clubs find nonprofits worth pitching, using public IRS 990 filings. Every prospect gets a 0–100 fit score that shows its reasons. 49 tests.
-<br><sub>TypeScript · Express · Prisma · Vitest</sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://your-a-ibrief.vercel.app"><img src="assets/yourAIbrief-1.jpg" alt="yourAIbrief newsletter preview"></a>
 
 **[yourAIbrief](https://github.com/Siddhanta22/yourAIbrief)** · [live ↗](https://your-a-ibrief.vercel.app) · An AI newsletter that writes itself from 50+ sources, on your topics and your schedule, with magic-link sign-in.
 <br><sub>Next.js · Prisma · PostgreSQL · Resend</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://swipeflix-alpha.vercel.app"><img src="assets/swipeflix-2.jpg" alt="Swipeflix onboarding quiz"></a>
 
 **[Swipeflix](https://github.com/Siddhanta22/swipeflix)** · [live ↗](https://swipeflix-alpha.vercel.app) · Can't pick a movie? Swipe. A weighted scoring model picks from live TMDB data, tuned by a 5-question quiz.
 <br><sub>React · Vite · TMDB API</sub>
 </td>
-<td width="50%" valign="top">
-
-### 🎲 Just for fun
-
-**[Chess](https://github.com/Siddhanta22/chess_442)** · Play chess against an opponent that thinks three moves ahead with minimax and alpha-beta pruning. Built from scratch in pygame.
-
-**More** in the [repositories](https://github.com/Siddhanta22?tab=repositories), and the stories behind each project on the [portfolio](https://siddhanta22.github.io/siddhantamohanty.github.io/).
-
-</td>
 </tr>
 </table>
+
+More in the [repositories](https://github.com/Siddhanta22?tab=repositories), and the stories behind each project on the [portfolio](https://siddhanta22.github.io/siddhantamohanty.github.io/).
 
 <br>
 
@@ -111,7 +96,7 @@ A Chrome extension that catches API keys, passwords and card numbers in your pro
 
 - **Deterministic where it can be, AI where it has to be.** Rewind replays without a model, and Self-Heal never lets the LLM decide severity.
 - **Private by default.** Prompt Tracer checks everything on your device, and nothing leaves the browser.
-- **Honest about its limits.** Scout shows why it scored a prospect. Prompt Tracer publishes its own [quality report](https://github.com/Siddhanta22/prompt_tracer/blob/main/docs/quality-report.md).
+- **Honest about its limits.** Self-Heal ignores past incidents that aren't really similar instead of guessing from them. Prompt Tracer publishes its own [quality report](https://github.com/Siddhanta22/prompt_tracer/blob/main/docs/quality-report.md).
 
 <br>
 
