@@ -17,31 +17,7 @@ Hi, I'm Siddhanta. Most of what's here started as *"there has to be a better way
 
 <br>
 
-## 🔨 On the bench
-
-<table>
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/prompt-tracer-dark.svg">
-  <img alt="Prompt Tracer catching an OpenAI key in a prompt and redacting it before it is sent" src="assets/prompt-tracer-light.svg" width="100%">
-</picture>
-</td>
-<td width="42%" valign="top">
-
-### [Prompt Tracer 3.0](https://github.com/Siddhanta22/prompt_tracer)
-
-A Chrome extension that catches API keys, passwords and card numbers in your prompt **before** ChatGPT, Claude, Gemini or five other sites get them. One click redacts them. It all runs on your device and makes no network requests.
-
-<sub>It used to be a prompt scorer. Testing showed the score measured keywords, not quality, so I rebuilt it around a problem the AI can't solve for you: once a secret is sent, it's too late.</sub>
-
-</td>
-</tr>
-</table>
-
-**Also building:** the backend of **Promise Path**, a learning platform for children living in NYC shelters (Django, React, volunteering with Mentor A Promise), and a redesign of [my portfolio](https://siddhanta22.github.io/siddhantamohanty.github.io/).
-
-#### ⚡ Recently shipped <sub>· updates itself every day</sub>
+## ⚡ Recently shipped <sub>· updates itself every day</sub>
 
 <!-- recent:start -->
 - **[siddhantamohanty.github.io](https://github.com/Siddhanta22/siddhantamohanty.github.io)** · [Projects: describe Prompt Tracer as the leak check it is now, with new screenshots](https://github.com/Siddhanta22/siddhantamohanty.github.io/commit/32e43c429bbb2516575002f4650393b699205bf5) <sub>2026-12-12</sub>
@@ -86,6 +62,26 @@ A Chrome extension that catches API keys, passwords and card numbers in your pro
 <br>
 
 ## 🧰 Tools for people
+
+<table>
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/prompt-tracer-dark.svg">
+  <img alt="Prompt Tracer catching an OpenAI key in a prompt and redacting it before it is sent" src="assets/prompt-tracer-light.svg" width="100%">
+</picture>
+</td>
+<td width="42%" valign="top">
+
+### [Prompt Tracer](https://github.com/Siddhanta22/prompt_tracer)
+
+A Chrome extension that catches API keys, passwords and card numbers in your prompt **before** ChatGPT, Claude, Gemini or five other sites get them. One click redacts them. It all runs on your device and makes no network requests.
+
+<sub>It used to be a prompt scorer. Testing showed the score measured keywords, not quality, so I rebuilt it around a problem the AI can't solve for you: once a secret is sent, it's too late.</sub>
+
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
