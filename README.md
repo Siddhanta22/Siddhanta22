@@ -1,113 +1,27 @@
-<a href="https://siddhanta22.github.io/siddhantamohanty.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2">
-    <img alt="Siddhanta Mohanty. I build AI agents, developer tools and apps people actually use." src="assets/header-light.svg?v=2" width="100%">
-  </picture>
-</a>
+# Hi, I'm Siddhanta 👋
 
-<p align="center">
-  <a href="https://siddhanta22.github.io/siddhantamohanty.github.io/"><img src="https://img.shields.io/badge/portfolio-e8792b?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/siddhanta-mohanty-13aa92222"><img src="https://img.shields.io/badge/linkedin-0f1724?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:siddhantamohanty22@gmail.com"><img src="https://img.shields.io/badge/say_hi-0f1724?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+I'm a software engineer and a Computer Science graduate from Penn State. I like problems I don't know how to solve yet, and building things from scratch until they work.
 
-> I like taking something slow, flaky or annoying and making it fast, predictable or gone.
+Most of what I build is AI agents, developer tools and full-stack apps.
 
-Hi, I'm Siddhanta. Most of what's here started as *"there has to be a better way to do this,"* and I usually learn the tech I need on the way. These days that's mostly AI agents that behave, developer tools, and apps that feel good to use.
+### A few things I've built
 
-<br>
+- **[Rewind](https://github.com/Siddhanta22/Rewind)**: Claude learns a browser workflow once, then it replays with zero LLM calls. 32x faster on the demo.
+- **[Self-Heal](https://github.com/Siddhanta22/Self-Healing-System)**: catches database errors, matches them to past incidents, and posts the likely fix to Slack.
+- **[Prompt Tracer](https://github.com/Siddhanta22/prompt_tracer)**: a Chrome extension that catches API keys and passwords in your prompt before ChatGPT or Claude sees them.
 
-## 🤖 Agents that behave
+These are a few favorites. There's plenty more in my [repositories](https://github.com/Siddhanta22?tab=repositories), so feel free to look around 👀
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rewind-dark.svg">
-  <img alt="Rewind demo workflow: 13.1 seconds with Claude in the loop, 0.41 seconds on replay, 32 times faster" src="assets/rewind-light.svg" width="100%">
-</picture>
+### Tech I use
 
-**[Rewind](https://github.com/Siddhanta22/Rewind)** · Claude works out a web app once, and the successful run is saved as a typed recipe. After that, a plain replay engine reruns it with new inputs and no LLM at all, and an MCP server hands each recipe to other agents as a tool. Agents can replay but never record, so a person has looked at every workflow before it runs unattended.
-<br><sub>Python · Playwright · Claude API · MCP · Pydantic</sub>
+<img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,flask,django,postgres,prisma,docker,vercel" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, Flask, Django, PostgreSQL, Prisma, Docker, Vercel">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Siddhanta22/Self-Healing-System"><img src="assets/self-healing-workflow.jpg" alt="Self-Heal workflow: retry, classify, find similar errors, explain, alert in Slack"></a>
+Plus Claude and OpenAI APIs, MCP, RAG, LangChain and Playwright.
 
-**[Self-Heal](https://github.com/Siddhanta22/Self-Healing-System)** · Database errors show up in Slack already explained, matched against past incidents, with a suggested fix. Retries and severity come from fixed rules, never from the LLM.
-<br><sub>Flask · LangChain · FAISS · PostgreSQL · Slack</sub>
-</td>
-<td width="50%" valign="top">
+### Outside of code
 
-**[AI Transcript](https://github.com/Siddhanta22/AI_transcript)** · Record or upload audio, transcribe it with Whisper, and let an LLM strip the "um"s and "like"s. [Watch the demo](https://www.loom.com/share/da220be0a60640dbbbe3ffa6c4182a31).
-<br><sub>FastAPI · Whisper · GPT-4o mini</sub>
+I love traveling and exploring new places.
 
-</td>
-</tr>
-</table>
+---
 
-<br>
-
-## 🧰 Tools for people
-
-<table>
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/prompt-tracer-dark.svg">
-  <img alt="Prompt Tracer catching an OpenAI key in a prompt and redacting it before it is sent" src="assets/prompt-tracer-light.svg" width="100%">
-</picture>
-</td>
-<td width="42%" valign="top">
-
-### [Prompt Tracer](https://github.com/Siddhanta22/prompt_tracer)
-
-A Chrome extension that catches API keys, passwords and card numbers in your prompt **before** ChatGPT, Claude, Gemini or five other sites get them. One click redacts them. It all runs on your device and makes no network requests.
-
-<sub>It used to be a prompt scorer. Testing showed the score measured keywords, not quality, so I rebuilt it around a problem the AI can't solve for you: once a secret is sent, it's too late.</sub>
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://your-a-ibrief.vercel.app"><img src="assets/yourAIbrief-1.jpg" alt="yourAIbrief newsletter preview"></a>
-
-**[yourAIbrief](https://github.com/Siddhanta22/yourAIbrief)** · [live ↗](https://your-a-ibrief.vercel.app) · An AI newsletter that writes itself from 50+ sources, on your topics and your schedule, with magic-link sign-in.
-<br><sub>Next.js · Prisma · PostgreSQL · Resend</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://swipeflix-alpha.vercel.app"><img src="assets/swipeflix-2.jpg" alt="Swipeflix onboarding quiz"></a>
-
-**[Swipeflix](https://github.com/Siddhanta22/swipeflix)** · [live ↗](https://swipeflix-alpha.vercel.app) · Can't pick a movie? Swipe. A weighted scoring model picks from live TMDB data, tuned by a 5-question quiz.
-<br><sub>React · Vite · TMDB API</sub>
-</td>
-</tr>
-</table>
-
-More in the [repositories](https://github.com/Siddhanta22?tab=repositories), and the stories behind each project on the [portfolio](https://siddhanta22.github.io/siddhantamohanty.github.io/).
-
-<br>
-
-## 🧭 What I like building
-
-- **Deterministic where it can be, AI where it has to be.** Rewind replays without a model, and Self-Heal never lets the LLM decide severity.
-- **Private by default.** Prompt Tracer checks everything on your device, and nothing leaves the browser.
-- **Honest about its limits.** Self-Heal ignores past incidents that aren't really similar instead of guessing from them. Prompt Tracer publishes its own [quality report](https://github.com/Siddhanta22/prompt_tracer/blob/main/docs/quality-report.md).
-
-<br>
-
-## 🛠️ What I build with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,react,nextjs,nodejs,express,fastapi,flask,django,postgres,mongodb,prisma,tailwind,vite,docker,githubactions,vercel&perline=10" alt="Python, TypeScript, JavaScript, C++, React, Next.js, Node.js, Express, FastAPI, Flask, Django, PostgreSQL, MongoDB, Prisma, Tailwind, Vite, Docker, GitHub Actions, Vercel">
-</p>
-
-**For AI:** Claude API · OpenAI API · MCP · RAG · LangChain · FAISS · Playwright agents
-
-<br>
-
-<p align="center">
-  <sub>Penn State CS ’26. Before this I did GenAI at HCLTech, RL research at Penn State and perception for the Advanced Vehicle Team. The long version is on my <a href="https://siddhanta22.github.io/siddhantamohanty.github.io/">portfolio</a>.<br>
-  Building something interesting? <a href="mailto:siddhantamohanty22@gmail.com">I'd love to hear about it.</a></sub>
-</p>
+[Portfolio](https://siddhanta22.github.io/siddhantamohanty.github.io/) · [LinkedIn](https://linkedin.com/in/siddhanta-mohanty-13aa92222) · [Email](mailto:siddhantamohanty22@gmail.com)
