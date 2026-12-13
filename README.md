@@ -1,7 +1,7 @@
 <a href="https://siddhanta22.github.io/siddhantamohanty.github.io/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Siddhanta Mohanty. I build agents, developer tools and apps people actually use." src="assets/header-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2">
+    <img alt="Siddhanta Mohanty. I build AI agents, developer tools and apps people actually use." src="assets/header-light.svg?v=2" width="100%">
   </picture>
 </a>
 
