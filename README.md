@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <a href="https://siddhanta22.github.io/siddhantamohanty.github.io/"><img src="https://img.shields.io/badge/portfolio-e8792b?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://siddhanta22.github.io/siddhantamohanty.github.io/"><img src="https://img.shields.io/badge/portfolio-e8792b?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/siddhanta-mohanty-13aa92222"><img src="https://img.shields.io/badge/linkedin-0f1724?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:siddhantamohanty22@gmail.com"><img src="https://img.shields.io/badge/say_hi-0f1724?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
